@@ -37,7 +37,7 @@ class BotDevice:
 	def post(self, data):
 		url = 'https://api.switch-bot.com/v1.0/devices/'+self.id+'/commands'
 		headers = {
-			'Content-Type': 'application/json; charset: utf8',
+			'Content-Type': 'application/json; charset=utf8',
 			'Authorization' : self.autho,
 		}
 		return request(url, headers, data, debug=self.debug)
